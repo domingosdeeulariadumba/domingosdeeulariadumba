@@ -35,9 +35,9 @@ Especially this jewel down here:
         <br>
         lıllılı.ıllı.ılılıılıı.lllııılı.
         <br>
-        🎧 <strong>Lupe Fiasco: <em>Haile Selassie</em> (feat. Nikki Jean)</strong>
+        🎧 <strong>Sara Tavares: <em>Txom Bom</em></strong>
         <br>
-        0:34 ———💚——— 4:49
+        2:17 ———💚——— 5:31
         <br>
         ◁◁  ▐  ▌  ▷▷
         <br>
