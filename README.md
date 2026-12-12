@@ -35,7 +35,7 @@ Especially this jewel down here:
         <br>
         lıllılı.ıllı.ılılıılıı.lllııılı.
         <br>
-        🎧 <strong>Sara Tavares: <em>Txom Bom</em></strong>
+        🎧 <strong>Sara Tavares · <em>Txom Bom</em></strong>
         <br>
         2:17 ———💚——— 5:31
         <br>
